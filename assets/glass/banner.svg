@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="S. Raja Sekhar Reddy — Aspiring SOC Analyst">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#14132A"/><stop offset=".5" stop-color="#191D3B"/><stop offset="1" stop-color="#0B2336"/></linearGradient>
+<radialGradient id="violet"><stop stop-color="#AD73FF" stop-opacity=".64"/><stop offset="1" stop-color="#6A46EC" stop-opacity="0"/></radialGradient>
+<radialGradient id="cyan"><stop stop-color="#29C5D9" stop-opacity=".49"/><stop offset="1" stop-color="#1ACDE7" stop-opacity="0"/></radialGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E8E8FF" stop-opacity=".17"/><stop offset="1" stop-color="#ACD7FF" stop-opacity=".04"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#C7A8FF" stop-opacity=".8"/><stop offset="1" stop-color="#73E4F5" stop-opacity=".45"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#D6B6FF"/><stop offset="1" stop-color="#73E4F5"/></linearGradient>
+</defs>
+<rect width="1200" height="340" rx="28" fill="url(#bg)"/><ellipse cx="240" cy="20" rx="450" ry="320" fill="url(#violet)"/><ellipse cx="1150" cy="300" rx="420" ry="330" fill="url(#cyan)"/>
+<rect x="25" y="25" width="1150" height="290" rx="24" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.6"/>
+<rect x="26" y="26" width="1148" height="288" rx="23" fill="none" stroke="white" stroke-opacity=".12"/>
+<text x="64" y="87" font-family="Arial,sans-serif" font-size="22" font-weight="600" fill="#D5C7FF" letter-spacing="3">SECURITY OPERATIONS · BLUE TEAM</text>
+<text x="61" y="154" font-family="Arial,sans-serif" font-size="54" font-weight="700" fill="#FFFFFF">S. Raja Sekhar Reddy</text>
+<text x="65" y="200" font-family="Arial,sans-serif" font-size="30" font-weight="600" fill="url(#accent)">Aspiring SOC Analyst</text>
+<text x="65" y="243" font-family="Arial,sans-serif" font-size="23" fill="#E7ECFA">SIEM monitoring · Threat detection · Incident investigation</text>
+<text x="65" y="281" font-family="Arial,sans-serif" font-size="18" fill="#CED8EA">B.Tech CSE 2027  /  India</text>
+<g transform="translate(1000 168)">
+<circle r="117" stroke="#B1ACF5" stroke-opacity=".27" stroke-width="1.5" fill="none"/>
+<circle r="92" stroke="#9AE6EE" stroke-opacity=".25" stroke-width="1.5" fill="none" stroke-dasharray="4 8"/>
+<rect x="-76" y="-76" width="152" height="152" rx="32" fill="url(#glass)" stroke="url(#edge)" stroke-width="2" transform="rotate(-12)"/>
+<path d="M0-55L45-36V4C45 30 22 49 0 59C-22 49-45 30-45 4V-36Z" fill="#172440" fill-opacity=".67" stroke="url(#accent)" stroke-width="3.2"/>
+<path d="m-23 1 15 15 31-32" fill="none" stroke="#9BEAF2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="-82" cy="-84" r="5" fill="#D7B8FF"/><circle cx="83" cy="82" r="5" fill="#7DE8F7"/>
+</g>
+</svg>

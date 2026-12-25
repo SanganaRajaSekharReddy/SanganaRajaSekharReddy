@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="205" viewBox="0 0 580 205" role="img" aria-label="Wireshark Analysis: DNS, TCP &amp; ICMP captures; Packet-level investigation">
+<defs><linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#27233E"/><stop offset="1" stop-color="#132B3B"/></linearGradient><radialGradient id="light"><stop stop-color="#B894FF" stop-opacity=".25"/><stop offset="1" stop-color="#B894FF" stop-opacity="0"/></radialGradient><linearGradient id="line"><stop stop-color="#B894FF" stop-opacity=".72"/><stop offset="1" stop-color="#7CD7ED" stop-opacity=".18"/></linearGradient></defs>
+<rect x="1" y="1" width="578" height="203" rx="20" fill="url(#panel)" stroke="url(#line)" stroke-width="2"/>
+<ellipse cx="467" cy="25" rx="115" ry="60" fill="url(#light)"/>
+<rect x="12" y="12" width="556" height="181" rx="14" fill="white" fill-opacity=".027" stroke="white" stroke-opacity=".06"/>
+<text x="27" y="38" fill="#B894FF" font-family="Arial,sans-serif" font-size="15" letter-spacing="1.1" font-weight="700">NETWORK INVESTIGATION</text>
+<text x="26" y="81" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="32" font-weight="700">Wireshark Analysis</text>
+<text x="27" y="119" fill="#DDE5F4" font-family="Arial,sans-serif" font-size="23">DNS, TCP &amp; ICMP captures</text>
+<text x="27" y="147" fill="#DDE5F4" font-family="Arial,sans-serif" font-size="23">Packet-level investigation</text>
+<text x="27" y="181" fill="#B894FF" font-family="Arial,sans-serif" font-size="17" font-weight="600">View repository  →</text>
+<g transform="translate(530 29)" fill="none" stroke="#B894FF" stroke-width="2" opacity=".8"><rect x="-15" y="-15" width="30" height="30" rx="8"/><path d="M-7 0h14M0-7v14"/></g>
+</svg>
