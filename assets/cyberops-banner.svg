@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">S. Raja Sekhar Reddy — CyberOps</title><desc id="desc">Black and crimson security operations banner with shield and radar elements.</desc>
+<defs>
+  <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101014"/><stop offset="1" stop-color="#08090D"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#DB163C" stop-opacity=".27"/><stop offset="1" stop-color="#DB163C" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#EC3153" stroke-opacity=".1"/></pattern>
+  <linearGradient id="red"><stop stop-color="#FF3659"/><stop offset="1" stop-color="#B50930"/></linearGradient>
+</defs>
+<rect width="1200" height="320" fill="url(#base)" rx="18"/>
+<rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="#47212B" stroke-width="2"/>
+<rect x="2" y="2" width="1196" height="316" rx="16" fill="url(#grid)"/>
+<ellipse cx="992" cy="158" rx="248" ry="160" fill="url(#glow)"/>
+<path d="M25 58V25H58 M1142 25H1175V58 M25 262V295H58 M1142 295H1175V262" fill="none" stroke="#EF3154" stroke-width="3"/>
+<path d="M56 63H95" stroke="#FF3659" stroke-width="4" stroke-linecap="round"/>
+<text x="111" y="68" font-family="monospace" font-weight="700" font-size="21" letter-spacing="5" fill="#FF526C">CYBEROPS / BLUE TEAM</text>
+<text x="54" y="136" font-family="Arial, sans-serif" font-size="54" font-weight="700" fill="#F8F8FA">S. Raja Sekhar Reddy</text>
+<text x="57" y="182" font-family="Arial,sans-serif" font-size="29" font-weight="600" fill="#F94A64">Aspiring SOC Analyst</text>
+<text x="58" y="223" font-family="Arial,sans-serif" font-size="22" fill="#C6C6CF">SIEM monitoring  /  Threat detection  /  Incident investigation</text>
+<path d="M58 252H765" stroke="#3E2630"/>
+<text x="58" y="279" font-family="monospace" font-size="17" fill="#ABADB8" letter-spacing="3">MONITOR. INVESTIGATE. DEFEND.</text>
+<g transform="translate(984 161)">
+  <circle r="126" fill="none" stroke="#E92A4D" stroke-opacity=".38" stroke-dasharray="4 10" stroke-width="2"/>
+  <circle r="107" fill="none" stroke="#EC3153" stroke-opacity=".44"/>
+  <circle r="88" fill="none" stroke="#EC3153" stroke-opacity=".24"/>
+  <path d="M0-107V107M-107 0H107" stroke="#EC3153" stroke-opacity=".25"/>
+  <path d="M0-73L61-48V5C61 42 23 68 0 79C-23 68-61 42-61 5V-48Z" fill="#190E15" stroke="url(#red)" stroke-width="4"/>
+  <path d="M-31 1L-9 23L33-21" fill="none" stroke="#FF4965" stroke-width="8" stroke-linecap="square" stroke-linejoin="round"/>
+  <path d="M0-107A107 107 0 0 1 107 0M0 107A107 107 0 0 1-107 0" fill="none" stroke="#FF3659" stroke-width="3"/>
+  <circle cx="75" cy="-76" r="5" fill="#FF697D"/>
+  <circle cx="-80" cy="72" r="4" fill="#FF697D"/>
+</g>
+</svg>
