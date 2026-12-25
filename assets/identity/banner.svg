@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-label="SR cybersecurity identity — S. Raja Sekhar Reddy, aspiring SOC analyst">
+<defs>
+<linearGradient id="surface" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#080E1A"/><stop offset="1" stop-color="#15102B"/></linearGradient>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6CF8FF"/><stop offset=".55" stop-color="#4DA5FF"/><stop offset="1" stop-color="#A88BFF"/></linearGradient>
+<radialGradient id="aura"><stop stop-color="#16B1E4" stop-opacity=".18"/><stop offset="1" stop-color="#16B1E4" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" stroke="#7DA6FF" stroke-opacity=".07" fill="none"/></pattern>
+</defs>
+<rect width="1200" height="350" rx="12" fill="url(#surface)"/><rect width="1200" height="350" rx="12" fill="url(#grid)"/>
+<ellipse cx="211" cy="170" rx="282" ry="170" fill="url(#aura)"/>
+<path d="M20 72V30L30 20H1170L1180 30V320L1170 330H30L20 320V278" fill="none" stroke="#356382" stroke-opacity=".8" stroke-width="1.5"/>
+<path d="M20 72V30L30 20H104M1096 20H1170L1180 30V72M1180 278V320L1170 330H1096M104 330H30L20 320V278" fill="none" stroke="url(#neon)" stroke-width="3"/>
+<g transform="translate(194 174)">
+<circle r="126" stroke="#74DFFF" stroke-opacity=".21" fill="none"/>
+<circle r="111" stroke="#70E4FF" stroke-opacity=".5" stroke-dasharray="3 8" fill="none" stroke-width="2"/>
+<circle r="97" stroke="#8CB7FF" stroke-opacity=".25" fill="none"/>
+<path d="M-126 0H-104M104 0H126M0-126V-104M0 104V126" stroke="#6DF6FF" stroke-width="2"/>
+<path d="M0-88L70-58V4C70 45 28 74 0 88C-28 74-70 45-70 4V-58Z" fill="#102A41" stroke="url(#neon)" stroke-width="3"/>
+<path d="M0-74L58-49V4C58 34 23 61 0 73C-23 61-58 34-58 4V-49Z" fill="#10182D" stroke="#62CDF3" stroke-opacity=".4"/>
+<text x="0" y="14" text-anchor="middle" fill="url(#neon)" font-family="Arial,sans-serif" font-size="52" font-weight="800" letter-spacing="-3">SR</text>
+<path d="M-26 35H26" stroke="#6AF5FC" stroke-width="2"/>
+<path d="M-109-55A122 122 0 0 1-55-109M55 109A122 122 0 0 0 109 55" fill="none" stroke="#6CF8FF" stroke-width="4"/>
+<circle cx="-109" cy="-55" r="4" fill="#6CF8FF"/><circle cx="109" cy="55" r="4" fill="#A88BFF"/>
+</g>
+<path d="M355 64V287M338 174H369" stroke="#23445E" stroke-width="1.5"/>
+<g font-family="Arial,sans-serif">
+<circle cx="391" cy="69" r="5" fill="#6CF8FF"/>
+<text x="407" y="75" font-size="21" fill="#83E9F7" font-weight="600" letter-spacing="3">CYBERSECURITY / BLUE TEAM</text>
+<text x="383" y="142" font-size="49" fill="#F2F6FF" font-weight="700">S. Raja Sekhar Reddy</text>
+<text x="387" y="188" font-size="34" font-weight="700" fill="url(#neon)">Aspiring SOC Analyst</text>
+<text x="388" y="230" font-size="23" fill="#B7C6DF">Security monitoring · Threat detection · Incident investigation</text>
+<path d="M388 251H1128" stroke="#426587" stroke-opacity=".5"/>
+<text x="388" y="283" font-size="19" fill="#C4B5FD" font-weight="600">B.Tech CSE · 2027</text>
+<text x="636" y="283" font-size="19" fill="#D7E6F8">Available for entry-level SOC roles &amp; internships</text>
+</g>
+<path d="M1088 42H1146V50H1124M1124 300H1146V308H1088" fill="none" stroke="#A88BFF" stroke-opacity=".6"/>
+</svg>
