@@ -1,16 +1,14 @@
 <div align="center">
 
-# S. Raja Sekhar Reddy
+<img width="100%" src="./assets/cyberops-banner.svg" alt="S. Raja Sekhar Reddy — Aspiring SOC Analyst | SIEM monitoring, threat detection and incident investigation" />
 
-**Aspiring SOC Analyst · Blue Team · Security Monitoring & Incident Investigation**
+<p><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=850&color=EF3154&center=true&vCenter=true&width=600&lines=Security+Operations+%7C+Blue+Team;Splunk+%2B+Wazuh+%2B+pfSense;Monitoring+%E2%86%92+Triage+%E2%86%92+Investigation" alt="Security operations, SIEM and network defense" /></p>
 
-B.Tech Computer Science & Engineering — Class of 2027 · India
+<a href="https://raja-soc-portfolio.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-B91C3C?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/sangana-raja-sekhar-reddy-906263300/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-17171C?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/SanganaRajaSekharReddy?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-17171C?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-<a href="https://raja-soc-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="View cybersecurity portfolio" /></a>
-<a href="https://www.linkedin.com/in/sangana-raja-sekhar-reddy-906263300/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-<a href="https://github.com/SanganaRajaSekharReddy?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
-
-**Open to SOC Analyst L1, Security Operations and Cybersecurity Internship opportunities.**
+**Open to SOC Analyst L1 · Security Operations · Cybersecurity Internships**
 
 </div>
 
@@ -18,100 +16,162 @@ B.Tech Computer Science & Engineering — Class of 2027 · India
 
 ## About me
 
-I am a Computer Science and Engineering student at KSRM College of Engineering, focused on defensive cybersecurity and security operations. I build isolated SOC labs to practice security event monitoring, log correlation, alert triage, network investigation and incident documentation.
+I'm a B.Tech Computer Science and Engineering student at KSRM College of Engineering, graduating in 2027. My focus is defensive cybersecurity: building practical SOC labs, analyzing security events and investigating endpoint, network and web security alerts.
 
-- Hands-on experience with **Splunk SPL, Wazuh SIEM, Windows Event Logs, Wireshark, pfSense and SafeLine WAF**.
-- Completed a 45-day cybersecurity internship with Avishkarana.
-- Building practical experience across endpoint, network and web security monitoring.
-- Currently developing my knowledge of Microsoft Defender, Microsoft Sentinel, MITRE ATT&CK and incident response.
+- Hands-on with **Splunk, Wazuh, pfSense, SafeLine WAF, Wireshark and Burp Suite**.
+- Completed a **45-day cybersecurity internship** with Avishkarana.
+- Developing skills in Microsoft Defender, Microsoft Sentinel, MITRE ATT&CK and incident response.
 
-## Technical skills
+## Security technology stack
 
-| Domain | Tools and capabilities |
-| :--- | :--- |
-| **SIEM & security operations** | Splunk, SPL, Wazuh, dashboards, log analysis, alert triage, basic detection rules |
-| **Endpoint security** | Windows Event Viewer, Windows authentication events, PowerShell logging, Wazuh agents, scheduled task monitoring |
-| **Network security** | pfSense, Wireshark, tcpdump, Nmap, TCP/IP, DNS, HTTP, firewall policies, network segmentation |
-| **Web & vulnerability security** | SafeLine WAF, Burp Suite, OWASP Juice Shop, Nessus (lab exposure), OWASP Top 10 awareness |
-| **Investigation & frameworks** | Incident reporting, evidence correlation, authentication analysis, MITRE ATT&CK fundamentals |
-| **Systems & scripting** | Windows, Ubuntu, Kali Linux, Python, PowerShell, Docker, VirtualBox, Git |
-| **Foundational knowledge** | Microsoft Defender for Endpoint, Microsoft Sentinel, Active Directory, IAM |
+**SIEM & detection**
 
-<p>
-<img alt="Splunk" src="https://img.shields.io/badge/Splunk-111827?style=flat-square&logo=splunk&logoColor=white" />
-<img alt="Wazuh" src="https://img.shields.io/badge/Wazuh-2563EB?style=flat-square" />
-<img alt="pfSense" src="https://img.shields.io/badge/pfSense-1F2937?style=flat-square&logo=pfsense&logoColor=white" />
-<img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
-<img alt="Burp Suite" src="https://img.shields.io/badge/Burp_Suite-EF6C00?style=flat-square&logo=burpsuite&logoColor=white" />
-<img alt="SafeLine" src="https://img.shields.io/badge/SafeLine_WAF-2563EB?style=flat-square" />
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-</p>
+<img alt="Splunk" src="https://img.shields.io/badge/Splunk-15151B?style=for-the-badge&logo=splunk&logoColor=FF4261" />
+<img alt="Wazuh" src="https://img.shields.io/badge/Wazuh-15151B?style=for-the-badge" />
+<img alt="SPL" src="https://img.shields.io/badge/SPL-15151B?style=for-the-badge" />
 
-## Featured security projects
+Security monitoring · Alert triage · Log correlation · Detection rules · Dashboards
 
-### SIEM, network defense & incident investigation
+**Network & web security**
 
-| Project | What I demonstrated |
-| :--- | :--- |
-| [**SafeLine WAF + Wazuh SIEM**](https://github.com/SanganaRajaSekharReddy/SafeLine-WAF-Wazuh-SIEM) | Centralized web security logs, custom detection rules, WAF event correlation and lab firewall hardening. |
-| **pfSense + Wazuh SOC Home Lab** | LAN/DMZ segmentation, firewall policy validation, connectivity troubleshooting, syslog ingestion and firewall log analysis. |
-| [**Splunk SOC Monitoring Dashboard**](https://github.com/SanganaRajaSekharReddy/soc-security-monitoring-dashboard-splunk) | SPL searches and six dashboard panels for login activity, failed logins, source IPs and user activity. |
-| [**Wazuh Authentication Monitoring**](https://github.com/SanganaRajaSekharReddy/Wazuh-Windows-Brute-Force-Monitoring) | Analyzed repeated failed Windows logins and Event ID 4625 in a controlled lab. |
-| [**PowerShell Activity Monitoring**](https://github.com/SanganaRajaSekharReddy/windows-powershell-monitoring-wazuh) | Collected Event ID 4104, investigated Wazuh alerts and reviewed MITRE ATT&CK mappings. |
-| **Burp Suite Web Application Security Lab** | HTTP request analysis, controlled OWASP Juice Shop testing, error investigation and defensive remediation recommendations. |
-| [**Wireshark Network Traffic Analysis**](https://github.com/SanganaRajaSekharReddy/network-traffic-analysis-wireshark) | Investigated DNS, TCP and ICMP traffic using packet captures from my own system. |
-| [**Python Mini SIEM**](https://github.com/SanganaRajaSekharReddy/SIEM-Security-Monitoring-and-Alert-System) | Built a Flask dashboard to analyze sample SSH and Apache logs and display security alerts. |
+<img alt="pfSense" src="https://img.shields.io/badge/pfSense-15151B?style=for-the-badge&logo=pfsense&logoColor=FF4261" />
+<img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-15151B?style=for-the-badge&logo=wireshark&logoColor=FF4261" />
+<img alt="SafeLine WAF" src="https://img.shields.io/badge/SafeLine_WAF-15151B?style=for-the-badge" />
+<img alt="Burp Suite" src="https://img.shields.io/badge/Burp_Suite-15151B?style=for-the-badge&logo=burpsuite&logoColor=FF4261" />
+<img alt="Nmap" src="https://img.shields.io/badge/Nmap-15151B?style=for-the-badge" />
+<img alt="Nessus" src="https://img.shields.io/badge/Nessus-15151B?style=for-the-badge" />
 
-### Additional investigations
+Firewall policy validation · Network segmentation · PCAP analysis · TCP/IP · DNS · HTTP · OWASP Top 10 awareness
 
-- [Windows security event analysis (4624 / 4625)](https://github.com/SanganaRajaSekharReddy/windows-security-log-analysis)
-- [Windows account lockout monitoring](https://github.com/SanganaRajaSekharReddy/Wazuh-Windows-Account-Lockout-Monitoring)
-- [Windows scheduled task monitoring](https://github.com/SanganaRajaSekharReddy/windows-scheduled-task-monitoring-wazuh)
-- [Suspicious network connection investigation](https://github.com/SanganaRajaSekharReddy/suspicious-network-connection-investigation)
-- [Python SOC log analysis and reporting dashboard](https://github.com/SanganaRajaSekharReddy/SOC-Monitoring-Dashboard-Security-Log-Analysis-Threat-Detection)
-- [Network discovery lab](https://github.com/SanganaRajaSekharReddy/nmap-network-scanning)
+**Endpoint & operating systems**
 
-All security testing described here is performed in authorized, isolated learning environments. Lab results are not presented as production incident experience.
+<img alt="Windows" src="https://img.shields.io/badge/Windows-15151B?style=for-the-badge" />
+<img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-15151B?style=for-the-badge" />
+<img alt="Linux" src="https://img.shields.io/badge/Linux-15151B?style=for-the-badge&logo=linux&logoColor=FF4261" />
+<img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-15151B?style=for-the-badge&logo=ubuntu&logoColor=FF4261" />
+<img alt="Kali Linux" src="https://img.shields.io/badge/Kali_Linux-15151B?style=for-the-badge&logo=kalilinux&logoColor=FF4261" />
 
-**[Explore my full portfolio, project evidence and résumé](https://raja-soc-portfolio.vercel.app)** · [Portfolio source code](https://github.com/SanganaRajaSekharReddy/Raja-SOC-Portfolio)
+Windows Event Viewer · Authentication events · Script Block Logging · Scheduled task monitoring · Wazuh agents
 
-## Certifications & professional development
+**Scripting & lab tools**
 
-| Credential / training | Issuer |
+<img alt="Python" src="https://img.shields.io/badge/Python-15151B?style=for-the-badge&logo=python&logoColor=FF4261" />
+<img alt="Docker" src="https://img.shields.io/badge/Docker-15151B?style=for-the-badge&logo=docker&logoColor=FF4261" />
+<img alt="VirtualBox" src="https://img.shields.io/badge/VirtualBox-15151B?style=for-the-badge&logo=virtualbox&logoColor=FF4261" />
+<img alt="Git" src="https://img.shields.io/badge/Git-15151B?style=for-the-badge&logo=git&logoColor=FF4261" />
+
+**Foundational knowledge:** Microsoft Defender for Endpoint, Microsoft Sentinel, Active Directory, IAM, MITRE ATT&CK, incident documentation.
+
+---
+
+## Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/SanganaRajaSekharReddy/SafeLine-WAF-Wazuh-SIEM">SafeLine WAF + Wazuh</a></h3>
+<img alt="Web defense & SIEM integration" src="https://img.shields.io/badge/Web_defense_%26_SIEM_integration-B91C3C?style=flat-square" />
+<p>Custom detection rules, web security log correlation and firewall hardening.</p>
+<a href="https://github.com/SanganaRajaSekharReddy/SafeLine-WAF-Wazuh-SIEM"><strong>View repository →</strong></a>
+</td>
+<td width="50%" valign="top">
+<h3>pfSense + Wazuh SOC Lab</h3>
+<img alt="Network defense" src="https://img.shields.io/badge/Network_defense-B91C3C?style=flat-square" />
+<p>LAN/DMZ segmentation, firewall policy validation, syslog collection and traffic investigation.</p>
+<em>Completed home lab · Repository private</em>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/SanganaRajaSekharReddy/soc-security-monitoring-dashboard-splunk">Splunk SOC Dashboard</a></h3>
+<img alt="SIEM monitoring" src="https://img.shields.io/badge/SIEM_monitoring-B91C3C?style=flat-square" />
+<p>Six SPL dashboard panels for authentication events, source IPs and login trends.</p>
+<a href="https://github.com/SanganaRajaSekharReddy/soc-security-monitoring-dashboard-splunk"><strong>View repository →</strong></a>
+</td>
+<td width="50%" valign="top">
+<h3>Burp Suite Web Security Lab</h3>
+<img alt="Application security" src="https://img.shields.io/badge/Application_security-B91C3C?style=flat-square" />
+<p>HTTP traffic inspection, OWASP Juice Shop lab testing and remediation recommendations.</p>
+<em>Completed home lab · Repository private</em>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/SanganaRajaSekharReddy/Wazuh-Windows-Brute-Force-Monitoring">Wazuh Authentication Monitoring</a></h3>
+<img alt="Endpoint monitoring" src="https://img.shields.io/badge/Endpoint_monitoring-B91C3C?style=flat-square" />
+<p>Investigated repeated failed Windows logins and Event ID 4625 in an isolated lab.</p>
+<a href="https://github.com/SanganaRajaSekharReddy/Wazuh-Windows-Brute-Force-Monitoring"><strong>View repository →</strong></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/SanganaRajaSekharReddy/windows-powershell-monitoring-wazuh">PowerShell Activity Monitoring</a></h3>
+<img alt="Endpoint investigation" src="https://img.shields.io/badge/Endpoint_investigation-B91C3C?style=flat-square" />
+<p>Collected Event ID 4104 and investigated Wazuh alerts with MITRE ATT&CK mappings.</p>
+<a href="https://github.com/SanganaRajaSekharReddy/windows-powershell-monitoring-wazuh"><strong>View repository →</strong></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/SanganaRajaSekharReddy/network-traffic-analysis-wireshark">Wireshark Traffic Analysis</a></h3>
+<img alt="Network investigation" src="https://img.shields.io/badge/Network_investigation-B91C3C?style=flat-square" />
+<p>Analyzed DNS, TCP and ICMP traffic captured from my own system.</p>
+<a href="https://github.com/SanganaRajaSekharReddy/network-traffic-analysis-wireshark"><strong>View repository →</strong></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/SanganaRajaSekharReddy/SIEM-Security-Monitoring-and-Alert-System">Python Mini SIEM</a></h3>
+<img alt="Security automation" src="https://img.shields.io/badge/Security_automation-B91C3C?style=flat-square" />
+<p>Flask dashboard for analysis of sample SSH and Apache logs and alert visualization.</p>
+<a href="https://github.com/SanganaRajaSekharReddy/SIEM-Security-Monitoring-and-Alert-System"><strong>View repository →</strong></a>
+</td>
+</tr>
+</table>
+
+### Other lab investigations
+
+- [Windows Security Event Analysis (4624 / 4625)](https://github.com/SanganaRajaSekharReddy/windows-security-log-analysis) · [Account Lockout Monitoring](https://github.com/SanganaRajaSekharReddy/Wazuh-Windows-Account-Lockout-Monitoring)
+- [Scheduled Task Monitoring](https://github.com/SanganaRajaSekharReddy/windows-scheduled-task-monitoring-wazuh) · [Suspicious Network Connection Investigation](https://github.com/SanganaRajaSekharReddy/suspicious-network-connection-investigation)
+- [Python SOC Log Analysis & Reporting](https://github.com/SanganaRajaSekharReddy/SOC-Monitoring-Dashboard-Security-Log-Analysis-Threat-Detection) · [Network Discovery Lab](https://github.com/SanganaRajaSekharReddy/nmap-network-scanning)
+
+All security testing is conducted in authorized, isolated learning environments.
+
+<div align="center">
+
+<a href="https://raja-soc-portfolio.vercel.app"><img alt="Explore full portfolio and project evidence" src="https://img.shields.io/badge/Explore_Full_Portfolio-B91C3C?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://github.com/SanganaRajaSekharReddy/Raja-SOC-Portfolio"><img alt="Portfolio source code" src="https://img.shields.io/badge/Portfolio_Source-17171C?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+</div>
+
+---
+
+## Certifications & training
+
+| Credential | Issuer |
 | :--- | :--- |
 | Certified System Administrator (CSA) | ServiceNow |
 | Junior Cybersecurity Analyst Career Path Exam | Cisco Networking Academy |
 | Foundations of Operationalizing MITRE ATT&CK v19 | AttackIQ Academy |
-| Cybersecurity Fundamentals (digital badge) | IBM SkillsBuild |
+| Cybersecurity Fundamentals | IBM SkillsBuild |
 | Introduction to Network Analysis | Centri |
 | Python Essentials 1 | Cisco Networking Academy |
 | Introduction to Snowflake | DataCamp |
-| 45-day Cybersecurity Internship | Avishkarana |
+| Cybersecurity Internship — 45 days | Avishkarana |
 
 ## Education
 
-**Bachelor of Technology — Computer Science and Engineering**  
-KSRM College of Engineering, Kadapa, Andhra Pradesh · Expected graduation: 2027
-
-## Connect
-
-I am interested in entry-level SOC Analyst, Cybersecurity Analyst and Security Operations roles where I can contribute to monitoring, investigation and continuous learning.
-
-[LinkedIn](https://www.linkedin.com/in/sangana-raja-sekhar-reddy-906263300/) · [Portfolio](https://raja-soc-portfolio.vercel.app) · [All repositories](https://github.com/SanganaRajaSekharReddy?tab=repositories)
-
-<details>
-<summary><strong>GitHub activity</strong></summary>
-
-![GitHub contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=SanganaRajaSekharReddy&theme=github-compact&hide_border=true)
-
-</details>
+**B.Tech — Computer Science & Engineering**  
+KSRM College of Engineering · Kadapa, India · Expected graduation: 2027
 
 ---
 
+## GitHub activity
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SanganaRajaSekharReddy&bg_color=0D0D12&color=E8E5E8&line=EF3154&point=FF748A&area=true&area_color=B91C3C&hide_border=true" alt="GitHub contribution activity" />
+</div>
+
 <div align="center">
 
-**Monitor. Investigate. Defend.**
+**MONITOR / INVESTIGATE / DEFEND**
+
+[Portfolio](https://raja-soc-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sangana-raja-sekhar-reddy-906263300/) · [GitHub](https://github.com/SanganaRajaSekharReddy)
 
 </div>
