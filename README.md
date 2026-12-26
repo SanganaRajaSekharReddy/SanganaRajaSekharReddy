@@ -85,6 +85,58 @@ B.Tech Computer Science and Engineering student at KSRM College of Engineering, 
 
 **[Explore all projects →](https://raja-soc-portfolio.vercel.app)**
 
+## Repository collection
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<img src="https://img.shields.io/badge/SIEM%20%26%20detection-0E7490?style=for-the-badge" alt="SIEM & detection"/>
+<ul>
+<li><a href="https://github.com/SanganaRajaSekharReddy/soc-security-monitoring-dashboard-splunk">Splunk SOC dashboard</a></li>
+<li><a href="https://github.com/SanganaRajaSekharReddy/SOC-Monitoring-Dashboard-Security-Log-Analysis-Threat-Detection">SOC monitoring dashboard</a></li>
+<li><a href="https://github.com/SanganaRajaSekharReddy/SIEM-Security-Monitoring-and-Alert-System">Python mini SIEM</a></li>
+<li><a href="https://github.com/SanganaRajaSekharReddy/Wazuh-Windows-Failed-Login-Detection">Wazuh failed-login detection</a></li>
+<li><a href="https://github.com/SanganaRajaSekharReddy/Wazuh-Windows-Brute-Force-Monitoring">Wazuh brute-force monitoring (lab)</a></li>
+</ul>
+</td>
+<td width="50%" valign="top">
+<img src="https://img.shields.io/badge/Endpoint%20investigations-1D4ED8?style=for-the-badge" alt="Endpoint investigations"/>
+<ul>
+<li><a href="https://github.com/SanganaRajaSekharReddy/windows-security-log-analysis">Windows security logs</a></li>
+<li><a href="https://github.com/SanganaRajaSekharReddy/windows-powershell-monitoring-wazuh">PowerShell monitoring</a></li>
+<li><a href="https://github.com/SanganaRajaSekharReddy/Wazuh-Windows-Account-Lockout-Monitoring">Account lockout monitoring</a></li>
+<li><a href="https://github.com/SanganaRajaSekharReddy/Wazuh-Windows-Successful-Login-Monitoring">Successful login monitoring</a></li>
+<li><a href="https://github.com/SanganaRajaSekharReddy/windows-scheduled-task-monitoring-wazuh">Scheduled task monitoring</a></li>
+<li><a href="https://github.com/SanganaRajaSekharReddy/windows-failed-login-investigation">Failed-login investigation</a></li>
+<li><a href="https://github.com/SanganaRajaSekharReddy/windows-successful-login-investigation">Successful-login investigation</a></li>
+</ul>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="https://img.shields.io/badge/Network%20%26%20web%20defense-5B21B6?style=for-the-badge" alt="Network & web defense"/>
+<ul>
+<li><a href="https://github.com/SanganaRajaSekharReddy/SafeLine-WAF-Wazuh-SIEM">SafeLine WAF + Wazuh</a></li>
+<li><a href="https://github.com/SanganaRajaSekharReddy/SafeLine-WAF-Web-Attack-Detection-and-Prevention.">SafeLine WAF monitoring lab</a></li>
+<li><a href="https://github.com/SanganaRajaSekharReddy/network-traffic-analysis-wireshark">Wireshark packet analysis</a></li>
+<li><a href="https://github.com/SanganaRajaSekharReddy/nmap-network-scanning">Network scanning lab</a></li>
+<li><a href="https://github.com/SanganaRajaSekharReddy/suspicious-network-connection-investigation">Network connection investigation</a></li>
+<li><a href="https://github.com/SanganaRajaSekharReddy/windows-dns-cache-investigation">DNS cache investigation</a></li>
+</ul>
+</td>
+<td width="50%" valign="top">
+<img src="https://img.shields.io/badge/Software%20%26%20portfolio-475569?style=for-the-badge" alt="Software & portfolio"/>
+<ul>
+<li><a href="https://github.com/SanganaRajaSekharReddy/Raja-SOC-Portfolio">SOC Portfolio</a></li>
+<li><a href="https://github.com/SanganaRajaSekharReddy/VaultTrail">VaultTrail</a></li>
+<li><a href="https://github.com/SanganaRajaSekharReddy/Bank-Loan-Management-System">Bank loan management system</a></li>
+</ul>
+</td>
+</tr>
+</table>
+
+**[Browse all public repositories →](https://github.com/SanganaRajaSekharReddy?tab=repositories)**
+
 ## Skills
 
 ### SIEM & endpoint monitoring
@@ -176,6 +228,22 @@ B.Tech Computer Science and Engineering student at KSRM College of Engineering, 
 </table>
 
 **[View certificate evidence in my portfolio →](https://raja-soc-portfolio.vercel.app)**
+
+## GitHub activity
+
+<div align="center">
+
+[![GitHub contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=SanganaRajaSekharReddy&bg_color=0B1625&color=B8C8E6&line=67E8DC&point=A5B4FC&area=true&area_color=2563EB&hide_border=true&radius=12&custom_title=Contribution%20Activity)](https://github.com/SanganaRajaSekharReddy)
+
+</div>
+
+**Selected lab updates**
+
+- **25 Dec 2026** · [Expanded the pfSense/Wazuh case study](https://github.com/SanganaRajaSekharReddy/Raja-SOC-Portfolio/commit/ec99b5da4deb63637466c231f5840cf538965d20)
+- **10 Dec 2026** · [Updated authentication lab documentation](https://github.com/SanganaRajaSekharReddy/Wazuh-Windows-Failed-Login-Detection/commit/e6cc0d33c0ef2929bfd4046b2761644db70aaf08)
+- **09 Dec 2026** · [Added WAF and Wazuh lab evidence](https://github.com/SanganaRajaSekharReddy/SafeLine-WAF-Wazuh-SIEM/commit/7b5ca30c3401d41c94cf72a003717270370c08d6)
+
+[View live GitHub contribution history →](https://github.com/SanganaRajaSekharReddy)
 
 ---
 
