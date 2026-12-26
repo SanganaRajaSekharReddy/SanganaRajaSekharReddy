@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="82" viewBox="0 0 1100 82" role="img" aria-label="Detect, triage, investigate, document">
+<rect x="1" y="1" width="1098" height="80" rx="11" fill="#0b1625" stroke="#273b51"/>
+<path d="M138 26H962" stroke="#3b5269" stroke-width="1.5"/>
+<circle cx="138" cy="26" r="5" fill="#78e8d9"><animate attributeName="cx" values="138;412;686;962" dur="8s" repeatCount="indefinite"/></circle>
+<circle cx="138" cy="26" r="8" fill="#0b1625" stroke="#8be2df" stroke-width="1.8"/><text x="138" y="58" font-family="Arial,Helvetica,sans-serif" font-weight="600" font-size="15" text-anchor="middle" fill="#8be2df">Detect</text><circle cx="412" cy="26" r="8" fill="#0b1625" stroke="#9cc6fb" stroke-width="1.8"/><text x="412" y="58" font-family="Arial,Helvetica,sans-serif" font-weight="600" font-size="15" text-anchor="middle" fill="#9cc6fb">Triage</text><circle cx="686" cy="26" r="8" fill="#0b1625" stroke="#b1b5ff" stroke-width="1.8"/><text x="686" y="58" font-family="Arial,Helvetica,sans-serif" font-weight="600" font-size="15" text-anchor="middle" fill="#b1b5ff">Investigate</text><circle cx="962" cy="26" r="8" fill="#0b1625" stroke="#c4b5fd" stroke-width="1.8"/><text x="962" y="58" font-family="Arial,Helvetica,sans-serif" font-weight="600" font-size="15" text-anchor="middle" fill="#c4b5fd">Document</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-label="S. Raja Sekhar Reddy, aspiring SOC analyst">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#11152a"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#53dbda"/><stop offset=".55" stop-color="#6e9eff"/><stop offset="1" stop-color="#b298fa"/></linearGradient>
+<linearGradient id="sweep"><stop stop-color="#6e9eff" stop-opacity="0"/><stop offset=".5" stop-color="#6e9eff" stop-opacity=".6"/><stop offset="1" stop-color="#6e9eff" stop-opacity="0"/></linearGradient>
+<pattern id="grid" width="35" height="35" patternUnits="userSpaceOnUse"><path d="M35 0H0V35" fill="none" stroke="#25354b" stroke-opacity=".32"/></pattern>
+<clipPath id="clip"><rect x="1" y="1" width="1098" height="298" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1100" height="300" fill="url(#bg)"/>
+<rect x="650" width="450" height="300" fill="url(#grid)"/>
+<path d="M675 185 720 185 738 148 757 210 779 169 809 169 836 120 855 197 880 150 914 150 930 182 965 182 990 140 1020 169 1060 169" fill="none" stroke="url(#accent)" stroke-width="2.3" opacity=".75"/>
+<rect x="650" y="0" width="80" height="300" fill="url(#sweep)" opacity=".34"><animate attributeName="x" values="600;1120" dur="9s" repeatCount="indefinite"/></rect>
+<circle cx="930" cy="182" r="5" fill="#9baeff"><animate attributeName="opacity" values=".4;1;.4" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="779" cy="169" r="4" fill="#71e2da"><animate attributeName="opacity" values="1;.3;1" dur="4s" repeatCount="indefinite"/></circle>
+<rect x="50" y="54" width="48" height="4" rx="2" fill="url(#accent)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="50" y="111" fill="#f0f5ff" font-size="40" font-weight="700">S. Raja Sekhar Reddy</text>
+<text x="51" y="153" fill="#8bdadf" font-size="23" font-weight="600">Aspiring SOC Analyst</text>
+<text x="51" y="185" fill="#9baabe" font-size="16">SIEM · Endpoint Monitoring · Network Security</text>
+<text x="51" y="243" fill="#c7d3e7" font-size="14">B.Tech CSE · 2027  |  Open to L1 roles &amp; internships</text>
+</g>
+<rect x="50" y="270" width="1000" height="2.5" rx="1.25" fill="#26364b"/>
+<rect x="50" y="270" width="160" height="2.5" rx="1.25" fill="url(#accent)"><animate attributeName="x" values="50;890;50" dur="12s" repeatCount="indefinite"/></rect>
+</g>
+<rect x=".5" y=".5" width="1099" height="299" rx="16" fill="none" stroke="#283a52"/>
+</svg>
