@@ -1,63 +1,53 @@
 <div align="center">
 
-<img width="100%" src="./assets/command-center/soc-center.png" alt="Illustrative modern security operations center with monitoring screens" />
+<img width="100%" src="./assets/bento/banner.svg" alt="S. Raja Sekhar Reddy — aspiring SOC Analyst, available for SOC L1 roles and internships, B.Tech CSE 2027" />
 
-# S. Raja Sekhar Reddy
-
-### Aspiring SOC Analyst
-
-**Security Monitoring · Threat Detection · Incident Investigation**
-
-![Blue Team](https://img.shields.io/badge/Blue_Team-1C64AE?style=flat-square) ![Open to work](https://img.shields.io/badge/Open_to_Work-137D63?style=flat-square) ![B.Tech CSE 2027](https://img.shields.io/badge/B.Tech_CSE_2027-263952?style=flat-square)
-
-<a href="https://raja-soc-portfolio.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-146DB8?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/sangana-raja-sekhar-reddy-906263300/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-14243A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" /></a>
-<a href="mailto:sekharraja4538@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-14243A?style=for-the-badge&logo=gmail&logoColor=38BDF8" /></a>
+<a href="https://raja-soc-portfolio.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-7958BC?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/sangana-raja-sekhar-reddy-906263300/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-34435D?style=for-the-badge&logo=linkedin&logoColor=C4B5FD" /></a>
+<a href="mailto:sekharraja4538@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-34435D?style=for-the-badge&logo=gmail&logoColor=F0AACD" /></a>
 
 </div>
 
-## Security Operations
+## Security Skills
 
 <div align="center">
 
-<img width="49%" src="./assets/command-center/skill-siem.svg" alt="SIEM Monitoring: Splunk · Wazuh · SPL" />
-<img width="49%" src="./assets/command-center/skill-network.svg" alt="Network Defense: pfSense · Wireshark · Nmap" />
+<img width="49%" src="./assets/bento/skill-siem.svg" alt="SIEM &amp; Detection: Splunk · Wazuh · SPL" />
+<img width="49%" src="./assets/bento/skill-network.svg" alt="Network Defense: pfSense · Wireshark · Nmap" />
 
-<img width="49%" src="./assets/command-center/skill-endpoint.svg" alt="Endpoint Security: Windows · PowerShell · Wazuh" />
-<img width="49%" src="./assets/command-center/skill-web.svg" alt="Web Security: SafeLine WAF · Burp Suite · Nessus" />
+<img width="49%" src="./assets/bento/skill-endpoint.svg" alt="Endpoint Security: Windows · PowerShell · Wazuh" />
+<img width="49%" src="./assets/bento/skill-web.svg" alt="Web Security: SafeLine · Burp Suite · Nessus" />
 
 </div>
 
-**Additional tools:** Python, Linux, Kali Linux, Docker, VirtualBox, Git.  
+**Tools & platforms:** Python, Linux, Kali Linux, Docker, VirtualBox, Git.  
 **Foundational knowledge:** Microsoft Sentinel, Defender for Endpoint, Active Directory, IAM, MITRE ATT&CK.
 
-## Featured Investigations
+## Featured Security Projects
 
 <div align="center">
 
-<a href="https://raja-soc-portfolio.vercel.app"><img width="49%" src="./assets/command-center/project-pfsense.svg" alt="pfSense + Wazuh: Firewall monitoring · LAN/DMZ · Syslog" /></a>
-<a href="https://github.com/SanganaRajaSekharReddy/SafeLine-WAF-Wazuh-SIEM"><img width="49%" src="./assets/command-center/project-safeline.svg" alt="SafeLine + Wazuh: Web security · WAF log correlation" /></a>
+<a href="https://github.com/SanganaRajaSekharReddy/SafeLine-WAF-Wazuh-SIEM"><img width="49%" src="./assets/bento/project-safeline.svg" alt="SafeLine + Wazuh: WAF log correlation · Detection rules" /></a>
+<a href="https://raja-soc-portfolio.vercel.app"><img width="49%" src="./assets/bento/project-pfsense.svg" alt="pfSense + Wazuh: LAN/DMZ firewall · Syslog ingestion" /></a>
 
-<a href="https://github.com/SanganaRajaSekharReddy/soc-security-monitoring-dashboard-splunk"><img width="49%" src="./assets/command-center/project-splunk.svg" alt="Splunk SOC Dashboard: SIEM analysis · Authentication events" /></a>
-<a href="https://raja-soc-portfolio.vercel.app"><img width="49%" src="./assets/command-center/project-burp.svg" alt="Burp Suite Lab: HTTP inspection · OWASP Juice Shop" /></a>
+<a href="https://github.com/SanganaRajaSekharReddy/soc-security-monitoring-dashboard-splunk"><img width="49%" src="./assets/bento/project-splunk.svg" alt="Splunk SOC Dashboard: SPL searches · Authentication activity" /></a>
+<a href="https://raja-soc-portfolio.vercel.app"><img width="49%" src="./assets/bento/project-burp.svg" alt="Burp Suite Security Lab: HTTP inspection · OWASP Juice Shop" /></a>
 
-<a href="https://github.com/SanganaRajaSekharReddy/windows-powershell-monitoring-wazuh"><img width="49%" src="./assets/command-center/project-powershell.svg" alt="PowerShell Monitoring: Endpoint detection · Event ID 4104" /></a>
-<a href="https://github.com/SanganaRajaSekharReddy/network-traffic-analysis-wireshark"><img width="49%" src="./assets/command-center/project-wireshark.svg" alt="Wireshark Analysis: Network investigation · DNS, TCP, ICMP" /></a>
+<a href="https://github.com/SanganaRajaSekharReddy/Wazuh-Windows-Brute-Force-Monitoring"><img width="49%" src="./assets/bento/project-wazuh.svg" alt="Wazuh Authentication: Failed login investigations · Event 4625" /></a>
+<a href="https://github.com/SanganaRajaSekharReddy/windows-powershell-monitoring-wazuh"><img width="49%" src="./assets/bento/project-powershell.svg" alt="PowerShell Monitoring: Script block logging · Event ID 4104" /></a>
 
-<a href="https://github.com/SanganaRajaSekharReddy/Wazuh-Windows-Brute-Force-Monitoring"><img width="49%" src="./assets/command-center/project-wazuh.svg" alt="Wazuh Authentication: Windows logon analysis · Event ID 4625" /></a>
-<a href="https://github.com/SanganaRajaSekharReddy/SIEM-Security-Monitoring-and-Alert-System"><img width="49%" src="./assets/command-center/project-minisiem.svg" alt="Python Mini SIEM: Sample log analysis · Flask dashboard" /></a>
+<a href="https://github.com/SanganaRajaSekharReddy/network-traffic-analysis-wireshark"><img width="49%" src="./assets/bento/project-wireshark.svg" alt="Wireshark Analysis: DNS, TCP and ICMP packet analysis" /></a>
+<a href="https://github.com/SanganaRajaSekharReddy/SIEM-Security-Monitoring-and-Alert-System"><img width="49%" src="./assets/bento/project-minisiem.svg" alt="Python Mini SIEM: Sample log analysis · Flask alerts" /></a>
 
 </div>
 
-pfSense and Burp Suite are private lab repositories; their cards link to my portfolio. All testing is conducted in authorized, isolated lab environments.
-
-## Investigation Workflow
-
-<img width="100%" src="./assets/command-center/workflow.svg" alt="Collect security logs, detect SIEM alerts, investigate and correlate evidence, report findings" />
+All security testing is performed in authorized, isolated lab environments. The pfSense and Burp Suite repositories remain private; their tiles open my portfolio.
 
 ## About Me
 
-Computer Science and Engineering student at KSRM College of Engineering, graduating in 2027. I'm focused on defensive cybersecurity and developing practical SOC analyst skills through hands-on labs in SIEM, network defense, endpoint monitoring and incident investigation. Completed a 45-day cybersecurity internship with Avishkarana.
+Computer Science and Engineering student at KSRM College of Engineering (2027), building hands-on SOC analyst experience in SIEM monitoring, alert triage, endpoint security, network defense and incident documentation. Completed a 45-day cybersecurity internship with Avishkarana.
+
+**SOC workflow:** Collect → Monitor → Triage → Investigate → Document.
 
 ## Certifications & Training
 
@@ -85,14 +75,15 @@ Computer Science and Engineering student at KSRM College of Engineering, graduat
 
 </details>
 
+
 ## GitHub Activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SanganaRajaSekharReddy&show_icons=true&hide_border=true&bg_color=0C1727&title_color=38BDF8&icon_color=38BDF8&text_color=E1ECF7" alt="GitHub statistics" />
-<img width="49%" src="https://streak-stats.demolab.com?user=SanganaRajaSekharReddy&background=0C1727&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E1ECF7&currStreakNum=E1ECF7&sideNums=E1ECF7&dates=A9BED4&hide_border=true" alt="GitHub contribution streak" />
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SanganaRajaSekharReddy&bg_color=0C1727&color=E1ECF7&line=38BDF8&point=BDDDFA&area=true&area_color=146DB8&hide_border=true" alt="GitHub contribution graph" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SanganaRajaSekharReddy&show_icons=true&hide_border=true&bg_color=1E2034&title_color=C4B5FD&icon_color=7DE2E8&text_color=E7E4F5" alt="GitHub statistics" />
+<img width="49%" src="https://streak-stats.demolab.com?user=SanganaRajaSekharReddy&background=1E2034&ring=C4B5FD&fire=7DE2E8&currStreakLabel=C4B5FD&sideLabels=E7E4F5&currStreakNum=E7E4F5&sideNums=E7E4F5&dates=AAB6CF&hide_border=true" alt="GitHub contribution streak" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SanganaRajaSekharReddy&bg_color=1E2034&color=E7E4F5&line=C4B5FD&point=7DE2E8&area=true&area_color=7958BC&hide_border=true" alt="GitHub contribution graph" />
 
-**[Portfolio](https://raja-soc-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sangana-raja-sekhar-reddy-906263300/) · [Repositories](https://github.com/SanganaRajaSekharReddy?tab=repositories)**
+[Portfolio](https://raja-soc-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sangana-raja-sekhar-reddy-906263300/) · [Repositories](https://github.com/SanganaRajaSekharReddy?tab=repositories)
 
 </div>
