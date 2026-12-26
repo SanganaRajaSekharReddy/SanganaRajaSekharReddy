@@ -31,12 +31,40 @@ B.Tech Computer Science and Engineering student at KSRM College of Engineering, 
 
 ## Skills
 
-| Domain | Tools |
-|---|---|
-| Security monitoring | Splunk SPL, Wazuh, Windows Event Viewer |
-| Network & web security | pfSense, SafeLine WAF, Wireshark, Burp Suite, Nessus, Nmap |
-| Scripting & lab environments | Python, PowerShell, Linux, Docker, VirtualBox, Git |
-| Foundations | MITRE ATT&CK, incident triage, AD/IAM, Microsoft Defender, Sentinel |
+### SIEM & endpoint monitoring
+
+![Splunk SPL](https://img.shields.io/badge/Splunk%20SPL-0E7490?style=for-the-badge&logo=splunk&logoColor=white)
+![Wazuh](https://img.shields.io/badge/Wazuh-0E7490?style=for-the-badge)
+![Windows Event Viewer](https://img.shields.io/badge/Windows%20Event%20Viewer-0E7490?style=for-the-badge)
+
+### Network defense
+
+![pfSense](https://img.shields.io/badge/pfSense-075985?style=for-the-badge&logo=pfsense&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-075985?style=for-the-badge&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-075985?style=for-the-badge)
+
+### Web & vulnerability security
+
+![SafeLine WAF](https://img.shields.io/badge/SafeLine%20WAF-5B21B6?style=for-the-badge)
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-5B21B6?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Nessus](https://img.shields.io/badge/Nessus-5B21B6?style=for-the-badge)
+
+### Scripting & lab infrastructure
+
+![Python](https://img.shields.io/badge/Python-1D4ED8?style=for-the-badge&logo=python&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-1D4ED8?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-1D4ED8?style=for-the-badge&logo=linux&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1D4ED8?style=for-the-badge&logo=docker&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-1D4ED8?style=for-the-badge&logo=virtualbox&logoColor=white)
+![Git](https://img.shields.io/badge/Git-1D4ED8?style=for-the-badge&logo=git&logoColor=white)
+
+### Security foundations
+
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-475569?style=for-the-badge)
+![Incident triage](https://img.shields.io/badge/Incident%20triage-475569?style=for-the-badge)
+![AD / IAM](https://img.shields.io/badge/AD%20%2F%20IAM-475569?style=for-the-badge)
+![Microsoft Defender](https://img.shields.io/badge/Microsoft%20Defender-475569?style=for-the-badge)
+![Microsoft Sentinel](https://img.shields.io/badge/Microsoft%20Sentinel-475569?style=for-the-badge)
 
 ## Training & certifications
 
