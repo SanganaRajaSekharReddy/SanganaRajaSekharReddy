@@ -1,23 +1,27 @@
 <div align="center">
 
-<img width="100%" src="./assets/terminal/profile.svg" alt="S. Raja Sekhar Reddy — Aspiring SOC Analyst | B.Tech CSE 2027 | Blue Team" />
+<img width="100%" src="./assets/neon-blueprint/header.svg" alt="S. Raja Sekhar Reddy · Aspiring SOC Analyst · Security monitoring, threat detection and incident investigation" />
 
-<a href="https://raja-soc-portfolio.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-174F3C?style=for-the-badge&logo=vercel&logoColor=9BEFCB" /></a>
-<a href="https://www.linkedin.com/in/sangana-raja-sekhar-reddy-906263300/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-19302F?style=for-the-badge&logo=linkedin&logoColor=9BEFCB" /></a>
-<a href="mailto:sekharraja4538@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-19302F?style=for-the-badge&logo=gmail&logoColor=9BEFCB" /></a>
-
-<img width="49%" src="./assets/terminal/toolkit.svg" alt="Security toolkit: Splunk, Wazuh, pfSense, Wireshark, Nmap, SafeLine, Burp Suite, Nessus, Windows, PowerShell, Python, Linux and Docker" />
-<img width="49%" src="./assets/terminal/progress.svg" alt="Completed SOC labs and currently learning Microsoft Sentinel and Defender" />
+<a href="https://raja-soc-portfolio.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-265B87?style=for-the-badge&logo=vercel&logoColor=80E9FF" /></a>
+<a href="https://www.linkedin.com/in/sangana-raja-sekhar-reddy-906263300/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-2B2850?style=for-the-badge&logo=linkedin&logoColor=C4B5FD" /></a>
+<a href="mailto:sekharraja4538@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-2B2850?style=for-the-badge&logo=gmail&logoColor=80E9FF" /></a>
 
 </div>
 
-## `~/about`
+## Security Technology Stack
+
+<img width="100%" src="./assets/neon-blueprint/skills.svg" alt="Endpoint monitoring, network defense, SIEM detection and web security tools" />
+
+**Additional skills:** Nessus, Python, Linux, Docker, VirtualBox, Git, log correlation and incident reporting.
+
+## About Me
 
 I'm a B.Tech CSE student at KSRM College of Engineering, graduating in 2027. My focus is security monitoring, alert triage, log correlation, network defense and incident investigation. I completed a 45-day cybersecurity internship with Avishkarana and continue developing practical skills in isolated SOC home labs.
 
 **Foundational knowledge:** Microsoft Sentinel, Microsoft Defender for Endpoint, Active Directory, IAM and MITRE ATT&CK.
 
-## `~/labs` — Security projects
+
+## Featured Security Projects
 
 | Project | Practical evidence |
 | :--- | :--- |
@@ -35,14 +39,12 @@ pfSense and Burp Suite project repositories remain private. All testing is perfo
 **[View my full portfolio, screenshots and résumé](https://raja-soc-portfolio.vercel.app)**
 
 
-## `~/workflow`
 
-```text
-Collect security logs → Monitor alerts → Triage & correlate
-          → Investigate evidence → Document findings
-```
+## Investigation Workflow
 
-## `~/credentials`
+<img width="100%" src="./assets/neon-blueprint/workflow.svg" alt="Collect security logs, monitor SIEM alerts, investigate evidence, document findings and remediation" />
+
+## Certifications & Training
 
 | Credential | Issuer |
 | :--- | :--- |
@@ -73,16 +75,19 @@ KSRM College of Engineering, Kadapa · Expected graduation: 2027
 
 </details>
 
-## `~/activity`
+
+## GitHub Activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SanganaRajaSekharReddy&show_icons=true&hide_border=true&bg_color=0F171D&title_color=79E7BC&icon_color=79E7BC&text_color=D5E5E1" alt="GitHub statistics" />
-<img width="49%" src="https://streak-stats.demolab.com?user=SanganaRajaSekharReddy&background=0F171D&ring=79E7BC&fire=79E7BC&currStreakLabel=79E7BC&sideLabels=D5E5E1&currStreakNum=D5E5E1&sideNums=D5E5E1&dates=A6B9B7&hide_border=true" alt="GitHub contribution streak" />
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SanganaRajaSekharReddy&bg_color=0F171D&color=D5E5E1&line=79E7BC&point=B4FBDC&area=true&area_color=245A4A&hide_border=true" alt="GitHub contribution graph" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SanganaRajaSekharReddy&show_icons=true&hide_border=true&bg_color=10182D&title_color=67DFFF&icon_color=C4B5FD&text_color=D9E5F4" alt="GitHub statistics" />
+<img width="49%" src="https://streak-stats.demolab.com?user=SanganaRajaSekharReddy&background=10182D&ring=67DFFF&fire=C4B5FD&currStreakLabel=67DFFF&sideLabels=D9E5F4&currStreakNum=D9E5F4&sideNums=D9E5F4&dates=A6B7DA&hide_border=true" alt="GitHub contribution streak" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SanganaRajaSekharReddy&bg_color=10182D&color=D9E5F4&line=67DFFF&point=C4B5FD&area=true&area_color=4472B7&hide_border=true" alt="GitHub contribution graph" />
+
+<img width="100%" src="./assets/neon-blueprint/footer.svg" alt="Monitor. Investigate. Defend." />
 
 [Portfolio](https://raja-soc-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sangana-raja-sekhar-reddy-906263300/) · [Repositories](https://github.com/SanganaRajaSekharReddy?tab=repositories)
 
-<sub>Original SOC-themed terminal artwork; design inspiration: <a href="https://github.com/hereisVaibhav/termfolio">Termfolio</a>.</sub>
+<sub>Original SOC artwork; design inspiration: <a href="https://github.com/ryanpolasky/ryme.md">RyMe.md</a> Neon and Blueprint families.</sub>
 
 </div>
