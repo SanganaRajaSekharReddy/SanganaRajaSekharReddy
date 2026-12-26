@@ -1,103 +1,112 @@
 <div align="center">
 
-<img width="100%" src="./assets/ascii-terminal/profile.svg" alt="S. Raja Sekhar Reddy, Aspiring SOC Analyst; animated ASCII portrait from my portfolio photo." />
+# S. Raja Sekhar Reddy
 
-<a href="https://raja-soc-portfolio.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-20282D?style=for-the-badge&logo=vercel&logoColor=8BE7AD" /></a>
-<a href="https://www.linkedin.com/in/sangana-raja-sekhar-reddy-906263300/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-20282D?style=for-the-badge&logo=linkedin&logoColor=8BE7AD" /></a>
-<a href="mailto:sekharraja4538@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-20282D?style=for-the-badge&logo=gmail&logoColor=8BE7AD" /></a>
+### Aspiring SOC Analyst · Blue Team & Security Operations
+
+B.Tech CSE · Class of 2027 · Open to SOC Analyst L1 roles & internships
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-075985?style=for-the-badge&logo=vercel&logoColor=white)](https://raja-soc-portfolio.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sangana-raja-sekhar-reddy-906263300/)
+[![Email](https://img.shields.io/badge/Email-312E81?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sekharraja4538@gmail.com)
 
 </div>
 
-## `$ cat ~/.about`
+## Security project showcase
 
-I'm a B.Tech CSE student at KSRM College of Engineering, graduating in 2027. My focus is security monitoring, alert triage, log correlation, network defense and incident investigation. I completed a 45-day cybersecurity internship with Avishkarana and continue developing practical skills in isolated SOC home labs.
+Real screenshots from my hands-on security labs. Select a project image to explore the lab and its documentation.
 
-**Foundational knowledge:** Microsoft Sentinel, Microsoft Defender for Endpoint, Active Directory, IAM and MITRE ATT&CK.
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/SanganaRajaSekharReddy/soc-security-monitoring-dashboard-splunk"><img src="assets/real-projects-style-c/p1-1.webp" width="100%" alt="Splunk SOC Dashboard — real lab screenshot"/></a>
+<h3>Splunk SOC Dashboard</h3>
+<sub>SIEM monitoring · SPL</sub>
+<p>Six monitoring panels for authentication activity and suspicious login trends.</p>
+<a href="https://github.com/SanganaRajaSekharReddy/soc-security-monitoring-dashboard-splunk"><b>Repository →</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/SanganaRajaSekharReddy/SafeLine-WAF-Wazuh-SIEM"><img src="assets/real-projects-style-c/p21-1.webp" width="100%" alt="SafeLine WAF + Wazuh — real lab screenshot"/></a>
+<h3>SafeLine WAF + Wazuh</h3>
+<sub>Web security · Log correlation</sub>
+<p>WAF event monitoring and custom Wazuh rules in a controlled home lab.</p>
+<a href="https://github.com/SanganaRajaSekharReddy/SafeLine-WAF-Wazuh-SIEM"><b>Repository →</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/SanganaRajaSekharReddy/Wazuh-Windows-Failed-Login-Detection"><img src="assets/real-projects-style-c/p9-1.webp" width="100%" alt="Windows Authentication Monitoring — real lab screenshot"/></a>
+<h3>Windows Authentication Monitoring</h3>
+<sub>Endpoint monitoring · Event 4625</sub>
+<p>Wazuh-based failed-login detection and authentication event review.</p>
+<a href="https://github.com/SanganaRajaSekharReddy/Wazuh-Windows-Failed-Login-Detection"><b>Repository →</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://raja-soc-portfolio.vercel.app"><img src="assets/real-projects-style-c/pfsense-wazuh-firewall-logs.webp" width="100%" alt="pfSense + Wazuh — real lab screenshot"/></a>
+<h3>pfSense + Wazuh</h3>
+<sub>Network defense · Syslog</sub>
+<p>Firewall pass/block records and centralized log ingestion in a virtual lab.</p>
+<a href="https://raja-soc-portfolio.vercel.app"><b>Portfolio case study →</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/SanganaRajaSekharReddy/windows-powershell-monitoring-wazuh"><img src="assets/real-projects-style-c/p17-1.webp" width="100%" alt="PowerShell Monitoring — real lab screenshot"/></a>
+<h3>PowerShell Monitoring</h3>
+<sub>Endpoint investigation · Event 4104</sub>
+<p>Script block logging and event review using Windows and Wazuh.</p>
+<a href="https://github.com/SanganaRajaSekharReddy/windows-powershell-monitoring-wazuh"><b>Repository →</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://raja-soc-portfolio.vercel.app"><img src="assets/real-projects-style-c/burpsuite-http-200.webp" width="100%" alt="Burp Suite Security Lab — real lab screenshot"/></a>
+<h3>Burp Suite Security Lab</h3>
+<sub>Application security · OWASP Juice Shop</sub>
+<p>HTTP traffic inspection and documentation in an authorized local lab.</p>
+<a href="https://raja-soc-portfolio.vercel.app"><b>Portfolio case study →</b></a>
+</td>
+</tr>
+</table>
 
-## `$ ls ~/toolkit`
+### More investigations & automation
 
-| Area | Tools & Skills |
-| :--- | :--- |
-| SIEM | Splunk, Wazuh, SPL, log correlation, security monitoring |
-| Endpoint | Windows Event Viewer, PowerShell, Wazuh agents |
-| Network | pfSense, Wireshark, Nmap, TCP/IP, DNS |
-| Web security | SafeLine WAF, Burp Suite, Nessus (lab exposure), OWASP |
-| Systems | Python, Linux, Docker, VirtualBox, Git |
-| Foundations | Microsoft Sentinel, Defender, IAM, Active Directory, MITRE ATT&CK |
+| Project | Focus |
+|---|---|
+| [Wireshark Network Traffic Analysis](https://github.com/SanganaRajaSekharReddy/network-traffic-analysis-wireshark) | DNS, TCP and ICMP packet analysis |
+| [Python Mini SIEM](https://github.com/SanganaRajaSekharReddy/SIEM-Security-Monitoring-and-Alert-System) | Sample log analysis and Flask alerts |
+| [Windows Security Log Analysis](https://github.com/SanganaRajaSekharReddy/windows-security-log-analysis) | Windows event review and documentation |
+| [Account Lockout Monitoring](https://github.com/SanganaRajaSekharReddy/Wazuh-Windows-Account-Lockout-Monitoring) | Authentication monitoring |
+| [Scheduled Task Monitoring](https://github.com/SanganaRajaSekharReddy/windows-scheduled-task-monitoring-wazuh) | Endpoint activity review |
+| [Network Connection Investigation](https://github.com/SanganaRajaSekharReddy/suspicious-network-connection-investigation) | Suspicious connections and evidence analysis |
 
-## `$ ls ~/labs`
+**[Explore my full portfolio →](https://raja-soc-portfolio.vercel.app)**
 
-| Project | Practical evidence |
-| :--- | :--- |
-| [**SafeLine WAF + Wazuh SIEM**](https://github.com/SanganaRajaSekharReddy/SafeLine-WAF-Wazuh-SIEM) | Centralized WAF logs, custom SIEM rules and defensive controls. |
-| **pfSense + Wazuh SOC Home Lab** | LAN/DMZ segmentation, firewall validation, syslog and network troubleshooting. |
-| [**Splunk SOC Dashboard**](https://github.com/SanganaRajaSekharReddy/soc-security-monitoring-dashboard-splunk) | Six monitoring panels, SPL searches and authentication event analysis. |
-| [**Wazuh Authentication Monitoring**](https://github.com/SanganaRajaSekharReddy/Wazuh-Windows-Brute-Force-Monitoring) | Analysis of repeated failed Windows authentication events. |
-| [**PowerShell Activity Monitoring**](https://github.com/SanganaRajaSekharReddy/windows-powershell-monitoring-wazuh) | Windows Script Block Logging, Event ID 4104 and Wazuh alert investigation. |
-| **Burp Suite Web Application Security Lab** | Controlled HTTP traffic analysis, OWASP Juice Shop and defensive recommendations. |
-| [**Wireshark Network Traffic Analysis**](https://github.com/SanganaRajaSekharReddy/network-traffic-analysis-wireshark) | DNS, TCP and ICMP analysis of local packet captures. |
-| [**Python Mini SIEM**](https://github.com/SanganaRajaSekharReddy/SIEM-Security-Monitoring-and-Alert-System) | Flask dashboard for sample SSH and Apache log analysis. |
+## About me
 
-pfSense and Burp Suite project repositories remain private. All testing is performed in authorized, isolated lab environments.
+Computer Science and Engineering student at KSRM College of Engineering, with hands-on experience using Splunk, Wazuh, SafeLine and pfSense in personal security labs. I focus on analyzing security events, investigating suspicious activity and documenting findings.
 
-**[View my full portfolio, screenshots and résumé](https://raja-soc-portfolio.vercel.app)**
+## Technical skills
 
+| Area | Hands-on tools & knowledge |
+|---|---|
+| SIEM & endpoint monitoring | Splunk SPL, Wazuh, Windows Event Viewer, PowerShell logging |
+| Network & web security | pfSense, SafeLine WAF, Wireshark, Burp Suite, Nessus, Nmap |
+| Automation & lab environments | Python, PowerShell, Linux, Docker, VirtualBox, Git |
+| Foundations | MITRE ATT&CK, incident triage, AD/IAM, Microsoft Defender and Sentinel fundamentals |
 
+## Training & certifications
 
-
-## `$ cat ~/.workflow`
-
-```text
-[1] Collect relevant security logs
-[2] Monitor dashboards and alerts
-[3] Triage and correlate evidence
-[4] Investigate and document findings
-[5] Recommend defensive remediation
-```
-
-## `$ cat ~/.credentials`
-
-| Credential | Issuer |
-| :--- | :--- |
-| Certified System Administrator | ServiceNow |
-| Junior Cybersecurity Analyst Career Path Exam | Cisco Networking Academy |
-| Foundations of Operationalizing MITRE ATT&CK v19 | AttackIQ Academy |
-| Cybersecurity Fundamentals | IBM SkillsBuild |
-| Introduction to Network Analysis | Centri |
-| Python Essentials 1 | Cisco Networking Academy |
-| Introduction to Snowflake | DataCamp |
-| Cybersecurity Internship · 45 days | Avishkarana |
-
-## Education
-
-**B.Tech, Computer Science and Engineering**  
-KSRM College of Engineering, Kadapa · Expected graduation: 2027
-
-
-<details>
-<summary><strong>More security labs</strong></summary>
-
-- [Windows Security Event Analysis (4624 / 4625)](https://github.com/SanganaRajaSekharReddy/windows-security-log-analysis)
-- [Account Lockout Monitoring](https://github.com/SanganaRajaSekharReddy/Wazuh-Windows-Account-Lockout-Monitoring)
-- [Scheduled Task Monitoring](https://github.com/SanganaRajaSekharReddy/windows-scheduled-task-monitoring-wazuh)
-- [Suspicious Network Connection Investigation](https://github.com/SanganaRajaSekharReddy/suspicious-network-connection-investigation)
-- [Python SOC Log Analysis and Reporting](https://github.com/SanganaRajaSekharReddy/SOC-Monitoring-Dashboard-Security-Log-Analysis-Threat-Detection)
-- [Network Discovery Lab](https://github.com/SanganaRajaSekharReddy/nmap-network-scanning)
-
-</details>
-
-
-
-## `$ ./contributions.sh`
+- ServiceNow Certified System Administrator (CSA)
+- Cisco Networking Academy — Junior Cybersecurity Analyst Career Path Exam; Python Essentials 1
+- AttackIQ Academy — Foundations of Operationalizing MITRE ATT&CK v19
+- IBM SkillsBuild — Cybersecurity Fundamentals
+- Centri — Introduction to Network Analysis
+- DataCamp — Introduction to Snowflake
+- Avishkarana — 45-day cybersecurity internship
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SanganaRajaSekharReddy&show_icons=true&hide_border=true&bg_color=0C1014&title_color=8BE7AD&icon_color=8BE7AD&text_color=DDE3E9" alt="GitHub statistics" />
-<img width="49%" src="https://streak-stats.demolab.com?user=SanganaRajaSekharReddy&background=0C1014&ring=8BE7AD&fire=8BE7AD&currStreakLabel=8BE7AD&sideLabels=DDE3E9&currStreakNum=DDE3E9&sideNums=DDE3E9&dates=A9B5BF&hide_border=true" alt="GitHub contribution streak" />
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SanganaRajaSekharReddy&bg_color=0C1014&color=DDE3E9&line=8BE7AD&point=DDE3E9&area=true&area_color=334A42&hide_border=true" alt="GitHub contribution graph" />
+**Interested in security operations, detection engineering and incident investigation.**
 
-[Portfolio](https://raja-soc-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sangana-raja-sekhar-reddy-906263300/) · [Repositories](https://github.com/SanganaRajaSekharReddy?tab=repositories)
-
-<sub>Original ASCII art sampled from my portfolio portrait. Design inspiration: <a href="https://github.com/Aiyzoxx/animated-terminal-profile">Animated Terminal Profile</a>.</sub>
+[View portfolio](https://raja-soc-portfolio.vercel.app) · [Connect on LinkedIn](https://www.linkedin.com/in/sangana-raja-sekhar-reddy-906263300/)
 
 </div>
