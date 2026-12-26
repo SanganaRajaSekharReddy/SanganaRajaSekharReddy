@@ -16,72 +16,21 @@ B.Tech Computer Science and Engineering student at KSRM College of Engineering, 
 
 ## Selected projects
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/SanganaRajaSekharReddy/soc-security-monitoring-dashboard-splunk"><img src="assets/premium-motion-d/projects/p1-1.webp" alt="Splunk SOC Dashboard — real screenshot from my lab" width="100%"/></a>
-<h3>Splunk SOC Dashboard</h3>
-<sub>SIEM · SPL</sub>
-<p>Six dashboard panels for login trends and authentication event analysis.</p>
-<a href="https://github.com/SanganaRajaSekharReddy/soc-security-monitoring-dashboard-splunk"><b>View repository →</b></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/SanganaRajaSekharReddy/SafeLine-WAF-Wazuh-SIEM"><img src="assets/premium-motion-d/projects/p21-1.webp" alt="SafeLine WAF + Wazuh — real screenshot from my lab" width="100%"/></a>
-<h3>SafeLine WAF + Wazuh</h3>
-<sub>WEB SECURITY · LOG CORRELATION</sub>
-<p>WAF monitoring and custom Wazuh rules in a home lab.</p>
-<a href="https://github.com/SanganaRajaSekharReddy/SafeLine-WAF-Wazuh-SIEM"><b>View repository →</b></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/SanganaRajaSekharReddy/Wazuh-Windows-Failed-Login-Detection"><img src="assets/premium-motion-d/projects/p9-1.webp" alt="Windows Authentication Monitoring — real screenshot from my lab" width="100%"/></a>
-<h3>Windows Authentication Monitoring</h3>
-<sub>ENDPOINT · EVENT 4625</sub>
-<p>Windows failed-login detection and authentication event review.</p>
-<a href="https://github.com/SanganaRajaSekharReddy/Wazuh-Windows-Failed-Login-Detection"><b>View repository →</b></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://raja-soc-portfolio.vercel.app"><img src="assets/premium-motion-d/projects/pfsense-wazuh-firewall-logs.webp" alt="pfSense + Wazuh — real screenshot from my lab" width="100%"/></a>
-<h3>pfSense + Wazuh</h3>
-<sub>NETWORK DEFENSE · SYSLOG</sub>
-<p>Firewall event records and centralized log ingestion.</p>
-<a href="https://raja-soc-portfolio.vercel.app"><b>View portfolio case study →</b></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/SanganaRajaSekharReddy/windows-powershell-monitoring-wazuh"><img src="assets/premium-motion-d/projects/p17-1.webp" alt="PowerShell Monitoring — real screenshot from my lab" width="100%"/></a>
-<h3>PowerShell Monitoring</h3>
-<sub>ENDPOINT · EVENT 4104</sub>
-<p>Script block logging and event investigation in Wazuh.</p>
-<a href="https://github.com/SanganaRajaSekharReddy/windows-powershell-monitoring-wazuh"><b>View repository →</b></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://raja-soc-portfolio.vercel.app"><img src="assets/premium-motion-d/projects/burpsuite-http-200.webp" alt="Burp Suite Security Lab — real screenshot from my lab" width="100%"/></a>
-<h3>Burp Suite Security Lab</h3>
-<sub>APPLICATION SECURITY</sub>
-<p>HTTP traffic inspection in an authorized OWASP Juice Shop lab.</p>
-<a href="https://raja-soc-portfolio.vercel.app"><b>View portfolio case study →</b></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/SanganaRajaSekharReddy/network-traffic-analysis-wireshark"><img src="assets/premium-motion-d/projects/p2-1.webp" alt="Wireshark Network Analysis — real screenshot from my lab" width="100%"/></a>
-<h3>Wireshark Network Analysis</h3>
-<sub>NETWORK · PCAP</sub>
-<p>Review of DNS, TCP and ICMP traffic in a lab capture.</p>
-<a href="https://github.com/SanganaRajaSekharReddy/network-traffic-analysis-wireshark"><b>View repository →</b></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/SanganaRajaSekharReddy/SIEM-Security-Monitoring-and-Alert-System"><img src="assets/premium-motion-d/projects/p13-1.webp" alt="Python Mini SIEM — real screenshot from my lab" width="100%"/></a>
-<h3>Python Mini SIEM</h3>
-<sub>AUTOMATION · PYTHON &amp; FLASK</sub>
-<p>Sample SSH and web event totals, timelines and alert review.</p>
-<a href="https://github.com/SanganaRajaSekharReddy/SIEM-Security-Monitoring-and-Alert-System"><b>View repository →</b></a>
-</td>
-</tr>
-</table>
+<div align="center">
+
+<a href="https://github.com/SanganaRajaSekharReddy/soc-security-monitoring-dashboard-splunk"><img src="assets/premium-motion-d/cyber-cards/splunk.svg" alt="Splunk SOC Dashboard — Six panels for authentication trends." width="49%"/></a>
+<a href="https://github.com/SanganaRajaSekharReddy/SafeLine-WAF-Wazuh-SIEM"><img src="assets/premium-motion-d/cyber-cards/shield.svg" alt="SafeLine WAF + Wazuh — WAF logs and custom monitoring rules." width="49%"/></a>
+
+<a href="https://github.com/SanganaRajaSekharReddy/Wazuh-Windows-Failed-Login-Detection"><img src="assets/premium-motion-d/cyber-cards/auth.svg" alt="Windows Authentication — Failed-login detection and review." width="49%"/></a>
+<a href="https://raja-soc-portfolio.vercel.app"><img src="assets/premium-motion-d/cyber-cards/network.svg" alt="pfSense + Wazuh — Firewall events and central log ingestion." width="49%"/></a>
+
+<a href="https://github.com/SanganaRajaSekharReddy/windows-powershell-monitoring-wazuh"><img src="assets/premium-motion-d/cyber-cards/terminal.svg" alt="PowerShell Monitoring — Script block logging and event review." width="49%"/></a>
+<a href="https://raja-soc-portfolio.vercel.app"><img src="assets/premium-motion-d/cyber-cards/web.svg" alt="Burp Suite Security Lab — HTTP inspection in a local lab." width="49%"/></a>
+
+<a href="https://github.com/SanganaRajaSekharReddy/network-traffic-analysis-wireshark"><img src="assets/premium-motion-d/cyber-cards/packet.svg" alt="Wireshark Network Analysis — DNS, TCP and ICMP packet review." width="49%"/></a>
+<a href="https://github.com/SanganaRajaSekharReddy/SIEM-Security-Monitoring-and-Alert-System"><img src="assets/premium-motion-d/cyber-cards/code.svg" alt="Python Mini SIEM — Sample log analysis and alert review." width="49%"/></a>
+
+</div>
 
 **[Explore all projects →](https://raja-soc-portfolio.vercel.app)**
 

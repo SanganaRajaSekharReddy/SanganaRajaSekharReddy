@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="166" viewBox="0 0 520 166" role="img" aria-label="PowerShell Monitoring: Script block logging and event review.">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1828"/><stop offset="1" stop-color="#11182b"/></linearGradient><radialGradient id="glow"><stop stop-color="#C4B5FD" stop-opacity=".16"/><stop offset="1" stop-color="#C4B5FD" stop-opacity="0"/></radialGradient><linearGradient id="rule"><stop stop-color="#C4B5FD"/><stop offset="1" stop-color="#C4B5FD" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="518" height="164" rx="13" fill="url(#bg)" stroke="#2a3c53"/>
+<circle cx="57" cy="65" r="58" fill="url(#glow)"/>
+<rect x="23" y="29" width="68" height="68" rx="13" fill="#C4B5FD" fill-opacity=".055" stroke="#C4B5FD" stroke-opacity=".35"/>
+<g transform="translate(33 39)" fill="none" color="#C4B5FD" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="42" height="38" rx="5"/><path d="m10 17 9 8-9 8M25 33h12"/></g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="109" y="32" font-size="12.5" letter-spacing=".9" font-weight="700" fill="#C4B5FD">ENDPOINT • EVENT 4104</text>
+<text x="109" y="61" font-size="22" font-weight="700" fill="#f0f5ff">PowerShell Monitoring</text>
+<text x="109" y="87" font-size="14" fill="#a9b9cf">Script block logging and event review.</text>
+<path d="M23 112H497" stroke="#2b3c51"/>
+<text x="23" y="140" font-size="14" font-weight="600" fill="#C4B5FD">View repository</text>
+<path d="M474 135h17m-6-6 6 6-6 6" stroke="#C4B5FD" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="13" y="1" width="159" height="2" rx="1" fill="url(#rule)"/>
+</svg>
