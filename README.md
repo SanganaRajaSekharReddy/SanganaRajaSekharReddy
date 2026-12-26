@@ -1,29 +1,23 @@
-<img width="100%" src="./assets/corporate/header.svg" alt="S. Raja Sekhar Reddy — Aspiring SOC Analyst" />
-
 <div align="center">
 
-**B.Tech CSE · 2027 · Open to SOC Analyst L1 and Cybersecurity Internships**
+<img width="100%" src="./assets/terminal/profile.svg" alt="S. Raja Sekhar Reddy — Aspiring SOC Analyst | B.Tech CSE 2027 | Blue Team" />
 
-[Portfolio](https://raja-soc-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sangana-raja-sekhar-reddy-906263300/) · [Email](mailto:sekharraja4538@gmail.com) · [Repositories](https://github.com/SanganaRajaSekharReddy?tab=repositories)
+<a href="https://raja-soc-portfolio.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-174F3C?style=for-the-badge&logo=vercel&logoColor=9BEFCB" /></a>
+<a href="https://www.linkedin.com/in/sangana-raja-sekhar-reddy-906263300/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-19302F?style=for-the-badge&logo=linkedin&logoColor=9BEFCB" /></a>
+<a href="mailto:sekharraja4538@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-19302F?style=for-the-badge&logo=gmail&logoColor=9BEFCB" /></a>
+
+<img width="49%" src="./assets/terminal/toolkit.svg" alt="Security toolkit: Splunk, Wazuh, pfSense, Wireshark, Nmap, SafeLine, Burp Suite, Nessus, Windows, PowerShell, Python, Linux and Docker" />
+<img width="49%" src="./assets/terminal/progress.svg" alt="Completed SOC labs and currently learning Microsoft Sentinel and Defender" />
 
 </div>
 
-## Professional Profile
+## `~/about`
 
-Cybersecurity-focused Computer Science and Engineering student at KSRM College of Engineering. I develop hands-on experience in SIEM monitoring, security event analysis, alert triage, network defense and incident investigation through authorized home labs. Completed a 45-day cybersecurity internship with Avishkarana.
+I'm a B.Tech CSE student at KSRM College of Engineering, graduating in 2027. My focus is security monitoring, alert triage, log correlation, network defense and incident investigation. I completed a 45-day cybersecurity internship with Avishkarana and continue developing practical skills in isolated SOC home labs.
 
-## Core Competencies
+**Foundational knowledge:** Microsoft Sentinel, Microsoft Defender for Endpoint, Active Directory, IAM and MITRE ATT&CK.
 
-| Security domain | Skills and tools |
-| :--- | :--- |
-| **Security operations** | Splunk, SPL, Wazuh, SIEM dashboards, alert triage, log correlation |
-| **Endpoint monitoring** | Windows Event Viewer, PowerShell, authentication events, scheduled tasks |
-| **Network security** | pfSense, Wireshark, Nmap, TCP/IP, DNS, firewall policies, segmentation |
-| **Web security** | SafeLine WAF, Burp Suite, Nessus (lab exposure), OWASP Top 10 awareness |
-| **Systems & scripting** | Windows, Ubuntu, Kali Linux, Python, PowerShell, Docker, Git, VirtualBox |
-| **Foundational knowledge** | Microsoft Sentinel, Defender for Endpoint, IAM, Active Directory, MITRE ATT&CK |
-
-## Selected Cybersecurity Projects
+## `~/labs` — Security projects
 
 | Project | Practical evidence |
 | :--- | :--- |
@@ -40,11 +34,15 @@ pfSense and Burp Suite project repositories remain private. All testing is perfo
 
 **[View my full portfolio, screenshots and résumé](https://raja-soc-portfolio.vercel.app)**
 
-## Investigation Approach
 
-Collect relevant logs → Monitor alerts → Triage and correlate events → Investigate evidence → Document findings and recommend remediation.
+## `~/workflow`
 
-## Certifications & Training
+```text
+Collect security logs → Monitor alerts → Triage & correlate
+          → Investigate evidence → Document findings
+```
+
+## `~/credentials`
 
 | Credential | Issuer |
 | :--- | :--- |
@@ -62,7 +60,9 @@ Collect relevant logs → Monitor alerts → Triage and correlate events → Inv
 **B.Tech, Computer Science and Engineering**  
 KSRM College of Engineering, Kadapa · Expected graduation: 2027
 
-## Additional Lab Work
+
+<details>
+<summary><strong>More security labs</strong></summary>
 
 - [Windows Security Event Analysis (4624 / 4625)](https://github.com/SanganaRajaSekharReddy/windows-security-log-analysis)
 - [Account Lockout Monitoring](https://github.com/SanganaRajaSekharReddy/Wazuh-Windows-Account-Lockout-Monitoring)
@@ -71,17 +71,18 @@ KSRM College of Engineering, Kadapa · Expected graduation: 2027
 - [Python SOC Log Analysis and Reporting](https://github.com/SanganaRajaSekharReddy/SOC-Monitoring-Dashboard-Security-Log-Analysis-Threat-Detection)
 - [Network Discovery Lab](https://github.com/SanganaRajaSekharReddy/nmap-network-scanning)
 
-<details>
-<summary><strong>GitHub activity</strong></summary>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SanganaRajaSekharReddy&bg_color=11243B&color=ECF5FA&line=43A9D6&point=ABD8EF&area=true&area_color=24688F&hide_border=true" alt="GitHub contribution graph" />
-
 </details>
 
----
+## `~/activity`
 
 <div align="center">
 
-[Portfolio](https://raja-soc-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sangana-raja-sekhar-reddy-906263300/) · [Email](mailto:sekharraja4538@gmail.com)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SanganaRajaSekharReddy&show_icons=true&hide_border=true&bg_color=0F171D&title_color=79E7BC&icon_color=79E7BC&text_color=D5E5E1" alt="GitHub statistics" />
+<img width="49%" src="https://streak-stats.demolab.com?user=SanganaRajaSekharReddy&background=0F171D&ring=79E7BC&fire=79E7BC&currStreakLabel=79E7BC&sideLabels=D5E5E1&currStreakNum=D5E5E1&sideNums=D5E5E1&dates=A6B9B7&hide_border=true" alt="GitHub contribution streak" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SanganaRajaSekharReddy&bg_color=0F171D&color=D5E5E1&line=79E7BC&point=B4FBDC&area=true&area_color=245A4A&hide_border=true" alt="GitHub contribution graph" />
+
+[Portfolio](https://raja-soc-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sangana-raja-sekhar-reddy-906263300/) · [Repositories](https://github.com/SanganaRajaSekharReddy?tab=repositories)
+
+<sub>Original SOC-themed terminal artwork; design inspiration: <a href="https://github.com/hereisVaibhav/termfolio">Termfolio</a>.</sub>
 
 </div>
